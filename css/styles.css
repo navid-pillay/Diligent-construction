@@ -1,7 +1,7 @@
 /* ===== Design tokens: swap these for the real brand colours ===== */
 :root {
-  --color-primary: #f2a900;      /* safety amber */
-  --color-primary-dark: #d18f00;
+  --color-primary: #dbb67b;      /* brand gold, from the logo */
+  --color-primary-dark: #c9a265;
   --color-dark: #12161c;         /* charcoal */
   --color-dark-2: #1c232c;
   --color-light: #f5f5f2;
@@ -58,15 +58,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 
-.logo { display: flex; align-items: center; gap: .7rem; }
-.logo-mark { width: 40px; height: 40px; color: var(--color-primary); }
-.logo-mark svg { width: 100%; height: 100%; }
-.logo-text {
-  font-family: var(--font-display); font-weight: 700; font-size: 1.45rem;
-  text-transform: uppercase; letter-spacing: .04em; line-height: 1;
-  display: flex; flex-direction: column;
-}
-.logo-text span { font-size: .62rem; font-weight: 500; letter-spacing: .32em; color: var(--color-primary); margin-top: 4px; }
+.logo { display: flex; align-items: center; }
+.logo img { display: block; height: 46px; width: auto; transition: height .3s; }
+.site-header.scrolled .logo img { height: 40px; }
 
 .main-nav { display: flex; align-items: center; gap: 2.2rem; }
 .main-nav ul { display: flex; gap: 1.9rem; }
@@ -173,7 +167,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 @media (max-width: 560px) {
   .hero-actions .btn { flex: 1 1 100%; }
   .scroll-cue { display: none; }
-  .logo-text { font-size: 1.2rem; }
+  .logo img { height: 36px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
